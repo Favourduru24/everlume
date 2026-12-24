@@ -42,7 +42,7 @@ export default function Hero() {
           style={delay(600)}
         >
           <Image
-            src="/images/images1.jpeg"
+            src="/images/hero3.jpeg"
             alt="Happy child"
             fill
             sizes="96px"
@@ -53,7 +53,7 @@ export default function Hero() {
         {/* Eyebrow */}
         <div className="hero-fade-up eyebrow mb-5 text-brand-primary" style={delay(0)}>
           <span className="hero-ping h-1.5 w-1.5 rounded-full bg-brand-primary" />
-          Welcome to Gemstone
+          Welcome to Topchoice
         </div>
 
         {/* Main Heading */}
@@ -103,7 +103,7 @@ export default function Hero() {
           style={delay(800)}
         >
           <Image
-            src="/images/images1.jpeg"
+            src="/images/hero3.jpeg"
             alt="Children learning together"
             fill
             sizes="96px"
