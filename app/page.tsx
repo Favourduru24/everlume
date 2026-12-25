@@ -10,6 +10,7 @@ import Testimonials from "./components/shared/Testimonials";
 import TrustFeatures from "./components/shared/TrustFeatures";
 import VisitCTA from "./components/shared/VisitCTA";
 import WhyJoyloo from "./components/shared/WhyJoyloo";
+import GalleryGrid from "./gallary/components/GalleryGrid";
 
 
 export default function HomePage() {
@@ -19,6 +20,7 @@ export default function HomePage() {
       <ClassroomShowcase/>
       <TrustFeatures/>
       <OurApproach/>
+      <GalleryGrid />
       <ProgramsSection/>
       <DailySchedule/>
       <ImpactStats/>

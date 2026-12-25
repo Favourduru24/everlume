@@ -85,15 +85,15 @@ export default function Hero() {
           style={delay(afterHeading + 250)}
         >
           <a href="#contact" className="primary-button hero-shine group">
-            Join Our Family
+             Schedule a visit
             <ArrowRight
               size={14}
               className="ml-2 transition-transform duration-300 group-hover:translate-x-1"
             />
           </a>
 
-          <a href="#programs" className="secondary-button">
-            View Programs
+          <a href="/admission/#apply" className="secondary-button">
+             Start Admission 
           </a>
         </div>
 

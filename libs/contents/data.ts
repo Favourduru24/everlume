@@ -305,7 +305,7 @@ export const programs = [
   ];
   
 
-  export const galleryCategories = ["All", "Classrooms", "Outdoor Play", "Arts & Crafts", "Events"] as const;
+  // export const galleryCategories = ["All", "Classrooms", "Outdoor Play", "Arts & Crafts", "Events"] as const;
 
 export type GalleryCategory = (typeof galleryCategories)[number];
 
@@ -321,16 +321,111 @@ export interface GalleryItem {
 const unsplashA = "/images/hero7.jpg";
 const unsplashB = "/images/hero2.jpg";
 
+export const galleryCategories = [
+  "All",
+  "Classrooms",
+  "Outdoor Play",
+  "Arts & Science",
+  "Events",
+] as const;
+
 export const galleryItems: GalleryItem[] = [
-  { id: "g1", src: "/images/hero6.jpg", alt: "Children learning together in a bright classroom", title: "Morning circle time", category: "Classrooms", ratio: "aspect-[4/3]" },
-  { id: "g2", src: "/images/images1.jpeg", alt: "Smiling child at play", title: "Big smiles, big ideas", category: "Outdoor Play", ratio: "aspect-[4/5]" },
-  { id: "g3", src: unsplashA, alt: "Educator reading with children", title: "Story corner", category: "Classrooms", ratio: "aspect-square" },
-  { id: "g4", src: "/images/hero2.jpg", alt: "Child focused on a learning activity", title: "Hands-on discovery", category: "Arts & Crafts", ratio: "aspect-[3/4]" },
-  { id: "g5", src: unsplashB, alt: "Children enjoying the learning environment", title: "Exploring together", category: "Events", ratio: "aspect-[4/3]" },
-  { id: "g6", src: "/images/images4.jpeg", alt: "Group activity in class", title: "Teamwork time", category: "Classrooms", ratio: "aspect-[4/5]" },
-  { id: "g7", src: "/images/images3.jpeg", alt: "Child painting", title: "Little artists", category: "Arts & Crafts", ratio: "aspect-square" },
-  { id: "g8", src: "/images/images1.jpeg", alt: "Child playing outdoors", title: "Fresh-air play", category: "Outdoor Play", ratio: "aspect-[4/3]" },
-  { id: "g9", src: unsplashA, alt: "Children at a school event", title: "Celebration day", category: "Events", ratio: "aspect-[3/4]" },
+  {
+    id: "g1",
+    src: "/images/classroom_img_1.jpg",
+    alt: "Pupils learning together in a bright classroom",
+    title: "Classroom Learning",
+    category: "Classrooms",
+    ratio: "aspect-[4/3]",
+  },
+  {
+    id: "g2",
+    src: "/images/classroom_img_2.jpg",
+    alt: "Pupils participating in classroom activities",
+    title: "Interactive Lessons",
+    category: "Classrooms",
+    ratio: "aspect-[4/5]",
+  },
+  {
+    id: "g3",
+    src: "/images/classroom_img_3.jpg",
+    alt: "Teacher guiding pupils during a learning session",
+    title: "Teacher-Led Learning",
+    category: "Classrooms",
+    ratio: "aspect-square",
+  },
+  {
+    id: "g4",
+    src: "/images/classroom_img_4.jpg",
+    alt: "Pupils working together on a classroom activity",
+    title: "Collaborative Learning",
+    category: "Classrooms",
+    ratio: "aspect-[4/3]",
+  },
+  {
+    id: "g5",
+    src: "/images/outdoor_img_1.jpg",
+    alt: "Children enjoying outdoor playground activities",
+    title: "Playground Adventures",
+    category: "Outdoor Play",
+    ratio: "aspect-[4/5]",
+  },
+  {
+    id: "g6",
+    src: "/images/outdoor_img_2.jpg",
+    alt: "Pupils participating in outdoor recreational activities",
+    title: "Outdoor Recreation",
+    category: "Outdoor Play",
+    ratio: "aspect-[4/3]",
+  },
+  {
+    id: "g7",
+    src: "/images/art_science_1.jpeg",
+    alt: "Pupils exploring painting and creative art activities",
+    title: "Creative Arts",
+    category: "Arts & Science",
+    ratio: "aspect-square",
+  },
+  {
+    id: "g8",
+    src: "/images/art_science_2.jpeg",
+    alt: "Pupils participating in hands-on science activities",
+    title: "Science Discovery",
+    category: "Arts & Science",
+    ratio: "aspect-[3/4]",
+  },
+  {
+    id: "g9",
+    src: "/images/art_science_3.jpeg",
+    alt: "Children exploring creative learning materials",
+    title: "Creative Exploration",
+    category: "Arts & Science",
+    ratio: "aspect-[4/3]",
+  },
+  {
+    id: "g10",
+    src: "/images/event_1.jpeg",
+    alt: "Pupils participating in a school celebration",
+    title: "School Celebration",
+    category: "Events",
+    ratio: "aspect-[4/3]",
+  },
+  {
+    id: "g11",
+    src: "/images/event_2.jpeg",
+    alt: "Pupils taking part in a school cultural event",
+    title: "Cultural Day",
+    category: "Events",
+    ratio: "aspect-[4/5]",
+  },
+  {
+    id: "g12",
+    src: "/images/event_3.jpeg",
+    alt: "Pupils and teachers attending a school event",
+    title: "School Community",
+    category: "Events",
+    ratio: "aspect-square",
+  },
 ];
 
 /* ───────── Admission ───────── */
@@ -409,8 +504,19 @@ export interface TeamMember {
 }
 
 export const team: TeamMember[] = [
-  { name: "Amara Okafor", role: "Founder & Head of School", bio: "Early-years specialist with a passion for play-based learning and warm, safe classrooms.", image: "/images/images1.jpeg" },
-  { name: "Daniel Mensah", role: "Lead Preschool Educator", bio: "Turns every lesson into an adventure, from storytelling to garden science.", image: "/images/images3.jpeg" },
-  { name: "Grace Bello", role: "Toddler Room Lead", bio: "Creates gentle routines that help our youngest learners feel calm and confident.", image: "/images/images4.jpeg" },
-  { name: "Tunde Adeyemi", role: "Creative Arts Teacher", bio: "Brings music, movement and messy art into every child's week.", image: "/images/images1.jpeg" },
+  { name: "Amara Okafor", role: "Founder & Head of School", bio: "Early-years specialist with a passion for play-based learning and warm, safe classrooms.", image: "/images/female_2.jpeg" },
+  { name: "Daniel Mensah", role: "Lead Preschool Educator", bio: "Turns every lesson into an adventure, from storytelling to garden science.", image: "/images/male_1.jpeg" },
+  { name: "Grace Bello", role: "Toddler Room Lead", bio: "Creates gentle routines that help our youngest learners feel calm and confident.", image: "/images/female_1.jpg" },
+  { name: "Tunde Adeyemi", role: "Creative Arts Teacher", bio: "Brings music, movement and messy art into every child's week.", image: "/images/male_2.jpeg" },
 ];
+
+export const site = {
+  name: "Your School Name",
+  tagline: "Where Little Minds Grow",
+  whatsapp: "2349136103781",
+} as const;
+
+export function waLink(message?: string): string {
+  const base = `https://wa.me/${site.whatsapp}`;
+  return message ? `${base}?text=${encodeURIComponent(message)}` : base;
+}
