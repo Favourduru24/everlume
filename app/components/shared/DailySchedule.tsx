@@ -40,7 +40,7 @@ function ScheduleItem({ time, title, description, icon, active = false }: Schedu
       </div>
 
       <div className="min-w-0 flex-1">
-        <span className="text-[9px] font-extrabold uppercase tracking-wider text-ink-soft">{time}</span>
+        <span className="text-[11px] font-extrabold uppercase tracking-wider text-ink-soft">{time}</span>
         <h3 className="mt-1 text-lg font-black tracking-tight text-ink">{title}</h3>
         <p className="mt-1 text-[16px] font-medium leading-relaxed text-ink-soft">{description}</p>
       </div>
@@ -107,7 +107,7 @@ export default function DailySchedule() {
         <div className="max-w-[400px]">
           <span className="schedule-up eyebrow mb-6 text-brand-primary" style={delay(0)}>
             <span className="hero-ping h-1.5 w-1.5 rounded-full bg-brand-primary" />
-            A Day at  Topchoice Academy
+            A Day at  Everlume Academy
           </span>
 
           <h2

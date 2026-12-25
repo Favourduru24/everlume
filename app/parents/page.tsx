@@ -3,8 +3,8 @@ import PageHero from "../components/shared/PageHero";
 import ResourcesList from "./components/ResourcesList";
 
 export const metadata: Metadata = {
-  title: "Parent Resources |  Topchoice",
-  description: "Forms, policies, menus and guides for  Topchoice International Academy families, all in one place.",
+  title: "Parent Resources |  Everlume",
+  description: "Forms, policies, menus and guides for  Everlume International Academy families, all in one place.",
 };
 
 export default function ParentResourcesPage() {

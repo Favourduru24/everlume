@@ -3,8 +3,8 @@ import { privacyPolicy } from "@/libs/contents/legal";
 import LegalPage from "./components/LegalPage";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Topchoice",
-  description: "How Topchoice collects, uses and protects information about children and families.",
+  title: "Privacy Policy | Everlume",
+  description: "How Everlume collects, uses and protects information about children and families.",
 };
 
 export default function PrivacyPolicyPage() {

@@ -23,11 +23,11 @@ export default function ProgramCard({
     <article className="relative z-10 flex min-h-[245px] flex-col rounded-card bg-surface-white p-5 shadow-soft sm:p-6">
 
       <div className="flex items-center justify-between">
-        <span className="text-[10px] font-extrabold uppercase tracking-widest text-ink-soft">
+        <span className="text-[11px] font-extrabold uppercase tracking-widest text-ink-soft">
           Program {number}
         </span>
 
-        <span className="rounded-full bg-surface-muted px-3 py-1 text-[10px] font-bold text-ink">
+        <span className="rounded-full bg-surface-muted px-3 py-1 text-[11px] font-bold text-ink">
           {age}
         </span>
       </div>

@@ -51,9 +51,9 @@ export default function Hero() {
         </div>
 
         {/* Eyebrow */}
-        <div className="hero-fade-up eyebrow mb-5 text-brand-primary" style={delay(0)}>
-          <span className="hero-ping h-1.5 w-1.5 rounded-full bg-brand-primary" />
-          Welcome to Topchoice
+        <div className="hero-fade-up eyebrow mb-5 text-brand-primary text-[14px]" style={delay(0)}>
+          <span className="hero-ping h-1.5 w-1.5 rounded-full bg-brand-primary " />
+          Welcome to Everlume
         </div>
 
         {/* Main Heading */}

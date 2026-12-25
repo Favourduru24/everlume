@@ -22,7 +22,7 @@ export default function OurStory() {
           <div className="reveal-scale relative aspect-[4/5] overflow-hidden rounded-section" style={delay(100)}>
             <Image
               src="/images/images4.jpeg"
-              alt="Children learning together at  Topchoice Academy"
+              alt="Children learning together at  Everlume Academy"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover transition-transform duration-700 hover:scale-105"
@@ -61,7 +61,7 @@ export default function OurStory() {
           </h2>
 
           <p className="reveal-up mt-5 text-[16px] font-medium leading-8 text-ink-soft" style={delay(240)}>
-Topchoice believes every child deserves quality education, strong values, and an environment to discover their potential. We are a learning community committed to raising confident, knowledgeable, and responsible future leaders.
+Everlume believes every child deserves quality education, strong values, and an environment to discover their potential. We are a learning community committed to raising confident, knowledgeable, and responsible future leaders.
 
 From Nursery through Primary to Secondary, we combine academic excellence, practical learning, and character development to prepare every student for a successful future.
           </p>

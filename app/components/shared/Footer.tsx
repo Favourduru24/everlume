@@ -52,16 +52,16 @@ export default function Footer() {
 
            <a href="/" className="flex items-center gap-4">
                        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-primary text-lg font-black text-white">
-                        <Image src={'/images/logo.webp'} width={500} height={500} alt="Topchoice Logo"/>
+                        <Image src={'/images/logo.png'} width={500} height={500} alt="Everlume Logo"/>
                        </span>
            
                        <div className="flex flex-col gap-">
                        <span className="text-[19px] font-black tracking-tight">
-                       Topchoice 
+                       Everlume
                        </span>
            
                        <span className="text-[19px] font-black tracking-tight hidden sm:inline-block">
-                       International Academy
+                       International School 
                        </span>
                        </div>
               </a>
@@ -128,22 +128,22 @@ export default function Footer() {
         <div className="mt-14 grid grid-cols-1 gap-5 border-t border-brand-border pt-8 sm:grid-cols-3">
 
           <a
-            href="mailto:hello@Topchoice.com"
-            className="flex items-center gap-3 text-[13px] font-semibold text-ink-soft hover:text-brand-primary"
+            href="mailto:hello@Everlume.com"
+            className="flex items-center gap-3 text-[14px] font-semibold text-ink-soft hover:text-brand-primary"
           >
             <Mail size={15} />
-            hello@Topchoice.com
+            hello@everlume.com
           </a>
 
           <a
             href="tel:+10000000000"
-            className="flex items-center gap-3 text-[13px] font-semibold text-ink-soft hover:text-brand-primary"
+            className="flex items-center gap-3 text-[14px] font-semibold text-ink-soft hover:text-brand-primary"
           >
             <Phone size={15} />
             Add your phone number
           </a>
 
-          <div className="flex items-center gap-3 text-[13px] font-semibold text-ink-soft">
+          <div className="flex items-center gap-3 text-[14px] font-semibold text-ink-soft">
             <MapPin size={15} />
             Add your school address
           </div>
@@ -154,7 +154,7 @@ export default function Footer() {
         <div className="mt-10 flex flex-col justify-between gap-5 border-t border-brand-border pt-7 sm:flex-row sm:items-center">
 
           <p className="text-[13px] font-semibold text-ink-soft">
-            © 2026 Topchoice. All rights reserved.
+            © 2026 Everlume. All rights reserved.
           </p>
 
           <div className="flex flex-wrap gap-6">

@@ -15,16 +15,16 @@ export default function Navbar() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-4">
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-primary text-lg font-black text-white">
-             <Image src={'/images/logo.webp'} width={500} height={500} alt="Topchoice Logo"/>
+             <Image src={'/images/logo.png'} width={500} height={500} alt="Everlume Logo"/>
             </span>
 
             <div className="flex flex-col gap-">
             <span className="text-[19px] font-black tracking-tight">
-            Topchoice 
+            Everlume 
             </span>
 
             <span className="text-[19px] font-black tracking-tight hidden sm:inline-block">
-            montessori school
+            International School 
             </span>
             </div>
           </a>

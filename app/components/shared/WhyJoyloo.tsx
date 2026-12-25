@@ -59,7 +59,7 @@ export default function WhyJoyloo() {
     >
       {/* Heading */}
       <div className="mb-12 text-center">
-        <span className="why-up eyebrow mb-5 text-brand-primary" style={delay(0)}>
+        <span className="why-up eyebrow mb-5 text-brand-primary text-[10px]" style={delay(0)}>
           <span className="approach-sparkle">
             <Sparkles size={13} />
           </span>
@@ -104,7 +104,7 @@ export default function WhyJoyloo() {
               className="why-caption block text-[10px] font-extrabold uppercase tracking-widest text-white/80"
               style={delay(1100)}
             >
-              The Topchoice Difference
+              The Everlume Difference
             </span>
             <p className="why-caption mt-1 text-lg font-black text-white" style={delay(1250)}>
               Every child matters.
